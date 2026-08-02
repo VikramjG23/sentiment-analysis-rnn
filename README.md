@@ -41,7 +41,6 @@ IMDB_Dataset.csv
 - PyTorch
 - Pandas
 - NumPy
-- Matplotlib
 - Scikit-learn
 - Jupyter Notebook
 
@@ -120,7 +119,7 @@ Some improvements I plan to make in the future:
 
 ## 📬 Author
 
-**Vikramjit Gupta**
+**Vikramjeet Gupta**
 
 B.Tech in Computer Science & Engineering
 
